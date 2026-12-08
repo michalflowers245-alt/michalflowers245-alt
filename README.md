@@ -21,18 +21,18 @@
 
 ## Skills 与方法工具
 
-- [anti-fraud-reasoning-skill](https://github.com/michalflowers245-alt/anti-fraud-reasoning-skill) — 反诈骗与逻辑推理陪练 Skill：基于公开内容整理识别框架和推理方法；非法律或投资建议。
+- [anti-fraud-reasoning-skill](https://github.com/michalflowers245-alt/anti-fraud-reasoning-skill) — 反诈骗与逻辑推理陪练 Skill：拆解高收益宣传、可疑交易和复杂说法，区分事实、推断、风险与核验步骤。
 - [business-plan-editor-skill](https://github.com/michalflowers245-alt/business-plan-editor-skill) — 中文商业计划书与路演稿编辑 Skill：先诊断定位、市场、竞品、商业模式和财务口径，再给结构与文案修改；不编造数据。
 - [case-to-principle-writing-skill](https://github.com/michalflowers245-alt/case-to-principle-writing-skill) — 从经典书籍案例提炼底层原理，再映射现实问题并生成写作角度、结构与标题的 Skill。
-- [ecommerce-operations-methodology-skill](https://github.com/michalflowers245-alt/ecommerce-operations-methodology-skill) — 电商经营方法论 Skill：分析机会、选品、供应、利润、内容获客、成交、交付与复购；原始帖子导出数据不在仓库。
-- [personal-writing-voice-skill](https://github.com/michalflowers245-alt/personal-writing-voice-skill) — 中文写作风格 Skill：依据真实材料强化清晰判断、结构表达和自然语言，避免夸张营销与焦虑话术。
+- [ecommerce-operations-methodology-skill](https://github.com/michalflowers245-alt/ecommerce-operations-methodology-skill) — 电商运营分析 Skill：检查机会、选品、供应、利润、内容获客、成交、履约和复购；不附第三方语料。
+- [personal-writing-voice-skill](https://github.com/michalflowers245-alt/personal-writing-voice-skill) — 中文个人写作风格 Skill：依据作者本人提供或授权的样本，改进结构、判断和表达；不模仿其他创作者。
 - [premium-web-ppt](https://github.com/michalflowers245-alt/premium-web-ppt) — 有章网页与PPT视觉设计 Skill：将200站参考整理为10种视觉方向，并附6组原创案例。
 - [product-management-skills](https://github.com/michalflowers245-alt/product-management-skills) — 产品经理工作流 Skill 套件：把模糊想法转成可验证需求、PRD、MVP、上线计划与复盘。
-- [public-methodology-coach-skill](https://github.com/michalflowers245-alt/public-methodology-coach-skill) — 公开思想与方法论陪练 Skill：将公开访谈、长文与原帖整理为分析框架；不构成投资建议。
+- [public-methodology-coach-skill](https://github.com/michalflowers245-alt/public-methodology-coach-skill) — 公开观点分析 Skill：从访谈、文章或用户提供材料中提取主张、证据、假设和决策规则，不模仿作者。
 - [self-media-writing-skills](https://github.com/michalflowers245-alt/self-media-writing-skills) — 中文自媒体思考与口播写作技能套件，覆盖问题拆解、选题、结构化文案和去 AI 腔润色。
 - [vibe-code-video-skill](https://github.com/michalflowers245-alt/vibe-code-video-skill) — 以音乐逆向推演为核心的 1080p60 HTML5 代码动画视频 Skill 与项目：低频重拍检测、丝滑 60fps 渲染与 4 风格示例；不含受版权保护的音频素材。
-- [wealth-values-coaching-skill](https://github.com/michalflowers245-alt/wealth-values-coaching-skill) — 财富观与人生观陪练 Skill：基于公开内容整理分析框架，帮助拆解个人决策与长期目标；不构成投资建议。
-- [xianyu-resale-diagnosis-skill](https://github.com/michalflowers245-alt/xianyu-resale-diagnosis-skill) — 闲鱼卖货诊断 Skill：围绕选品、供给、履约与风控分析；内容来自公开材料，非闲鱼官方指南。
+- [wealth-values-coaching-skill](https://github.com/michalflowers245-alt/wealth-values-coaching-skill) — 财富观与人生决策陪练 Skill：围绕金钱、工作、家庭和长期目标梳理约束、证据、取舍与小实验；非投资建议。
+- [xianyu-resale-diagnosis-skill](https://github.com/michalflowers245-alt/xianyu-resale-diagnosis-skill) — 闲鱼经营诊断 Skill：根据用户提供的经营事实定位选品、刊登、定价、履约和风控问题；不承诺流量或收入。
 
 ## 演示与作品
 
