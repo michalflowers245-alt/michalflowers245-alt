@@ -5,6 +5,7 @@
 ## 工作台与本机工具
 
 - [local-workbench-hub](https://github.com/michalflowers245-alt/local-workbench-hub) — 本机工作台总入口：集中检查、启动多个本地服务并打开项目链接；本机路径和运行配置留在设备上。
+- [window-leads-workbench](https://github.com/michalflowers245-alt/window-leads-workbench) — 门窗出海获客与销售协同工作台，管理企业线索、业主询价、报价跟进和本地合作伙伴；含本机版与隔离 D1/R2 演示源码。
 - [self-media-content-workbench](https://github.com/michalflowers245-alt/self-media-content-workbench) — 自媒体四岗位本机内容工作台，覆盖热点研究、文案共创、视频剪辑与发布数据回流；公开仓库不含个人工作区数据和凭据。
 - [matchmaking-content-workbench](https://github.com/michalflowers245-alt/matchmaking-content-workbench) — 相亲内容创作工作台：覆盖朋友圈、小红书、抖音文案、内容雷达与小红书原文归档；业务数据、浏览器会话和凭据留在本机。
 - [shanju-content-workbench](https://github.com/michalflowers245-alt/shanju-content-workbench) — 闪聚星球本机内容工作台源码，支持热点研究、文案创作和平台内容归档；不含用户数据与凭据。
