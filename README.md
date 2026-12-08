@@ -18,6 +18,7 @@
 - [opc-ecommerce-workbench](https://github.com/michalflowers245-alt/opc-ecommerce-workbench) — OPC 一人电商本机工作台源码：八岗位、项目与 SKU、利润核算、任务和审批；默认合成数据，本地数据库与凭据不随仓库发布，外部平台适配器未完成实接验证。
 - [funeral-service-platform](https://github.com/michalflowers245-alt/funeral-service-platform) — 中文殡葬服务查询与费用估算界面原型；使用合成示例，未接入真实地点、报价、预约或紧急联系。
 - [wechat-channels-publisher](https://github.com/michalflowers245-alt/wechat-channels-publisher) — macOS 视频号发布自动化 Skill：通过豆包浏览器中的微信视频号助手发布视频/图文，并用截图回查；不含账号登录态和凭据。
+- [feishu-codex-bridge](https://github.com/michalflowers245-alt/feishu-codex-bridge) — 飞书机器人接入本机 Codex CLI；强制用户白名单、默认只读沙箱；真实飞书与模型链路尚未验收。
 
 ## Skills 与方法工具
 
