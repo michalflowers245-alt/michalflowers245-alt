@@ -36,6 +36,7 @@
 
 ## 演示与作品
 
+- [skyline-arena](https://github.com/michalflowers245-alt/skyline-arena) — Godot 4 离线高机动 FPS 桌面原型：含训练场、角色技能、三种武器和 Bot 竞技场；当前持续开发，尚非发行成品。
 - [arena-strike-fps](https://github.com/michalflowers245-alt/arena-strike-fps) — 浏览器端单人 3D FPS 原型：180 秒回合，对战 5 名 AI 对手，支持键鼠和触屏。
 - [four-story-residential-walkthrough](https://github.com/michalflowers245-alt/four-story-residential-walkthrough) — 四层概念住宅建筑漫游短片：从灰模逐步展示各层室内与露台。
 - [hengding-deduction-game](https://github.com/michalflowers245-alt/hengding-deduction-game) — 《衡定：规则之外》中文浏览器 3D 推理博弈游戏第一章原型，含旧城区探索、对话、调查和少数决断。
@@ -52,6 +53,7 @@
 
 - [`local-workbench-hub`](https://github.com/michalflowers245-alt/local-workbench-hub) 是可复用的通用模板；张熙电脑上的个人化总入口、实际路径和端口配置保留在本机，没有上传。
 - `matchmaking-content-workbench`、`shanju-content-workbench` 与 `self-media-content-workbench` 是不同仓库和工作台快照，不能相互覆盖。
+- `skyline-arena` 与 `arena-strike-fps` 是两个独立 FPS 项目：前者为 Godot 桌面原型，后者为浏览器游戏。
 - `physics-teaching-workbench-recovery-patch` 是基于旧基线的历史补丁；README 标明当前不能直接套用到最新主项目。
 - `portfolio-site-backup` 是供本地预览的静态备份；线上作品集是 [`michalflowers245-alt.github.io`](https://github.com/michalflowers245-alt/michalflowers245-alt.github.io)。
 - 公开仓库的原型、实验、持续开发项目会在各自 README 中注明；请先看状态和验证范围。
