@@ -9,6 +9,7 @@
 - [self-media-content-workbench](https://github.com/michalflowers245-alt/self-media-content-workbench) — 自媒体四岗位本机内容工作台，覆盖热点研究、文案共创、视频剪辑与发布数据回流；公开仓库不含个人工作区数据和凭据。
 - [matchmaking-content-workbench](https://github.com/michalflowers245-alt/matchmaking-content-workbench) — 相亲内容创作工作台：覆盖朋友圈、小红书、抖音文案、内容雷达与小红书原文归档；业务数据、浏览器会话和凭据留在本机。
 - [shanju-content-workbench](https://github.com/michalflowers245-alt/shanju-content-workbench) — 闪聚星球本机内容工作台源码，支持热点研究、文案创作和平台内容归档；不含用户数据与凭据。
+- [simple-expense-tracker](https://github.com/michalflowers245-alt/simple-expense-tracker) — 轻记账本地网页：手动记录收入/支出并按日、周、月查看分类统计；记录只存在当前浏览器，不含账户同步。
 - [physics-teaching-workbench](https://github.com/michalflowers245-alt/physics-teaching-workbench) — 物理教学本机工作台源码，涵盖课前测、试卷诊断、学生题单与课后制作；不含真实学生资料、原卷或运行数据库。
 - [ielts-study-workbench](https://github.com/michalflowers245-alt/ielts-study-workbench) — Local-first IELTS Academic study workbench for reading, speaking feedback, test preparation and progress records; private learner data stays local.
 - [hk-us-stock-workbench](https://github.com/michalflowers245-alt/hk-us-stock-workbench) — 港美股日终研究工作台，提供 DEMO 合成行情、机会池、图表与无前视历史回放，并可独立连接富途只读报价。
