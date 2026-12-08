@@ -21,6 +21,7 @@
 ## Skills 与方法工具
 
 - [anti-fraud-reasoning-skill](https://github.com/michalflowers245-alt/anti-fraud-reasoning-skill) — 反诈骗与逻辑推理陪练 Skill：基于公开内容整理识别框架和推理方法；非法律或投资建议。
+- [business-plan-editor-skill](https://github.com/michalflowers245-alt/business-plan-editor-skill) — 中文商业计划书与路演稿编辑 Skill：先诊断定位、市场、竞品、商业模式和财务口径，再给结构与文案修改；不编造数据。
 - [case-to-principle-writing-skill](https://github.com/michalflowers245-alt/case-to-principle-writing-skill) — 从经典书籍案例提炼底层原理，再映射现实问题并生成写作角度、结构与标题的 Skill。
 - [ecommerce-operations-methodology-skill](https://github.com/michalflowers245-alt/ecommerce-operations-methodology-skill) — 电商经营方法论 Skill：分析机会、选品、供应、利润、内容获客、成交、交付与复购；原始帖子导出数据不在仓库。
 - [personal-writing-voice-skill](https://github.com/michalflowers245-alt/personal-writing-voice-skill) — 中文写作风格 Skill：依据真实材料强化清晰判断、结构表达和自然语言，避免夸张营销与焦虑话术。
