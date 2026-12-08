@@ -38,6 +38,7 @@
 - [hengding-deduction-game](https://github.com/michalflowers245-alt/hengding-deduction-game) — 《衡定：规则之外》中文浏览器 3D 推理博弈游戏第一章原型，含旧城区探索、对话、调查和少数决断。
 - [mobile-data-history-video](https://github.com/michalflowers245-alt/mobile-data-history-video) — Remotion 制作的竖屏动画短片源码，讲解中国移动上网、流量套餐与通信政策的发展节点。
 - [neon-escape](https://github.com/michalflowers245-alt/neon-escape) — 霓虹主题的浏览器 3D 无尽飞行游戏原型，支持键盘与触屏操作。
+- [end-of-time-interactive-art](https://github.com/michalflowers245-alt/end-of-time-interactive-art) — 《时间的尽头》浏览器端实时 3D 宇宙艺术：探索星仪、倒转时间并收集记忆；源码与静态包已发布，演示站尚未部署。
 - [poisson-fit-demo](https://github.com/michalflowers245-alt/poisson-fit-demo) — 泊松分布动态拟合教学演示，使用可复现的模拟公交到站数据展示概率分布。
 - [windmark-arena](https://github.com/michalflowers245-alt/windmark-arena) — Windmark Arena 桌面与手机浏览器俯视角弓箭生存游戏原型，包含安全区、补给、升级和多种敌人 AI。
 - [michalflowers245-alt.github.io](https://github.com/michalflowers245-alt/michalflowers245-alt.github.io) — 个人作品集与项目展示网站（GitHub Pages）。
