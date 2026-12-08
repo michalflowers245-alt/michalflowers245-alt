@@ -8,6 +8,7 @@
 - [window-leads-workbench](https://github.com/michalflowers245-alt/window-leads-workbench) — 门窗出海获客与销售协同工作台，管理企业线索、业主询价、报价跟进和本地合作伙伴；含本机版与隔离 D1/R2 演示源码。
 - [self-media-content-workbench](https://github.com/michalflowers245-alt/self-media-content-workbench) — 自媒体四岗位本机内容工作台，覆盖热点研究、文案共创、视频剪辑与发布数据回流；公开仓库不含个人工作区数据和凭据。
 - [matchmaking-content-workbench](https://github.com/michalflowers245-alt/matchmaking-content-workbench) — 相亲内容创作工作台：覆盖朋友圈、小红书、抖音文案、内容雷达与小红书原文归档；业务数据、浏览器会话和凭据留在本机。
+- [opc-copywriting-workbench](https://github.com/michalflowers245-alt/opc-copywriting-workbench) — 通用化的中文 OPC 内容研究与文案工作台源码，涵盖研究、起草、主编复核和来源追溯；真实模型及平台发布尚未验收。
 - [shanju-content-workbench](https://github.com/michalflowers245-alt/shanju-content-workbench) — 闪聚星球本机内容工作台源码，支持热点研究、文案创作和平台内容归档；不含用户数据与凭据。
 - [simple-expense-tracker](https://github.com/michalflowers245-alt/simple-expense-tracker) — 轻记账本地网页：手动记录收入/支出并按日、周、月查看分类统计；记录只存在当前浏览器，不含账户同步。
 - [physics-teaching-workbench](https://github.com/michalflowers245-alt/physics-teaching-workbench) — 物理教学本机工作台源码，涵盖课前测、试卷诊断、学生题单与课后制作；不含真实学生资料、原卷或运行数据库。
@@ -53,7 +54,7 @@
 ## 项目之间的关系与状态
 
 - [`local-workbench-hub`](https://github.com/michalflowers245-alt/local-workbench-hub) 是可复用的通用模板；张熙电脑上的个人化总入口、实际路径和端口配置保留在本机，没有上传。
-- `matchmaking-content-workbench`、`shanju-content-workbench` 与 `self-media-content-workbench` 是不同仓库和工作台快照，不能相互覆盖。
+- `matchmaking-content-workbench` 是相亲垂直工作台；`opc-copywriting-workbench` 是不含本机业务画像的通用 OPC 文案源码；`shanju-content-workbench` 是闪聚星球工作台源码；`self-media-content-workbench` 覆盖自媒体四岗位。它们用途与状态不同，不能相互覆盖。
 - `skyline-arena` 与 `arena-strike-fps` 是两个独立 FPS 项目：前者为 Godot 桌面原型，后者为浏览器游戏。
 - `physics-teaching-workbench-recovery-patch` 是基于旧基线的历史补丁；README 标明当前不能直接套用到最新主项目。
 - `portfolio-site-backup` 是供本地预览的静态备份；线上作品集是 [`michalflowers245-alt.github.io`](https://github.com/michalflowers245-alt/michalflowers245-alt.github.io)。
