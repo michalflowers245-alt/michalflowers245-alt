@@ -29,7 +29,7 @@
 - [business-plan-editor-skill](https://github.com/michalflowers245-alt/business-plan-editor-skill) — 中文商业计划书与路演稿编辑 Skill：先诊断定位、市场、竞品、商业模式和财务口径，再给结构与文案修改；不编造数据。
 - [case-to-principle-writing-skill](https://github.com/michalflowers245-alt/case-to-principle-writing-skill) — 从经典书籍案例提炼底层原理，再映射现实问题并生成写作角度、结构与标题的 Skill。
 - [ecommerce-operations-methodology-skill](https://github.com/michalflowers245-alt/ecommerce-operations-methodology-skill) — 电商运营分析 Skill：检查机会、选品、供应、利润、内容获客、成交、履约和复购；不附第三方语料。
-- [personal-writing-voice-skill](https://github.com/michalflowers245-alt/personal-writing-voice-skill) — 中文写作风格教练 Skill：依据用户提供或授权的样本辅助选题、结构分析、文案改写与口播/文章写作；不模仿其他创作者。
+- [chinese-writing-style-coach](https://github.com/michalflowers245-alt/chinese-writing-style-coach) — 中文写作风格教练 Skill：将用户自有或已获授权的写作样本转成结构、语气和表达规则，再用于选题、改稿和写作；不模仿其他创作者。
 - [premium-web-ppt](https://github.com/michalflowers245-alt/premium-web-ppt) — 有章网页与PPT视觉设计 Skill：将200站参考整理为10种视觉方向，并附6组原创案例。
 - [product-management-skills](https://github.com/michalflowers245-alt/product-management-skills) — 产品经理工作流 Skill 套件：把模糊想法转成可验证需求、PRD、MVP、上线计划与复盘。
 - [public-methodology-coach-skill](https://github.com/michalflowers245-alt/public-methodology-coach-skill) — 公开观点分析 Skill：从访谈、文章或用户提供材料中提取主张、证据、假设和决策规则，不模仿作者。
