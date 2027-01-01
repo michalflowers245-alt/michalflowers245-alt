@@ -2,6 +2,28 @@
 
 这里汇总账号的公开项目，帮助访客先按用途找到仓库。项目状态、安装步骤和验证范围以各仓库 README 为准；列表不代表每个项目都是已部署产品。
 
+## 工作台与项目
+
+[个人主页](https://michalflowers245-alt.github.io/) · [全部 13 个入口](https://michalflowers245-alt.github.io/workbench/) · [总入口源码](https://github.com/michalflowers245-alt/local-workbench-hub)
+
+| 序号 | 名称 | 可以看到什么 | 入口 |
+| --- | --- | --- | --- |
+| 01 | [张老师物理](https://michalflowers245-alt.github.io/workbench/?project=physics-teaching-workbench) | 从一道错题到分层复测 | [示例](https://michalflowers245-alt.github.io/workbench/?project=physics-teaching-workbench) · [GitHub](https://github.com/michalflowers245-alt/physics-teaching-workbench) |
+| 02 | [雅思学习工作台](https://michalflowers245-alt.github.io/workbench/?project=ielts-study-workbench) | 听说读写与每日练习 | [示例](https://michalflowers245-alt.github.io/workbench/?project=ielts-study-workbench) · [GitHub](https://github.com/michalflowers245-alt/ielts-study-workbench) |
+| 03 | [自媒体四员工工作台](https://michalflowers245-alt.github.io/workbench/?project=self-media-content-workbench) | 选题、写稿、剪辑与复盘 | [示例](https://michalflowers245-alt.github.io/workbench/?project=self-media-content-workbench) · [GitHub](https://github.com/michalflowers245-alt/self-media-content-workbench) |
+| 04 | [闪聚星球 · 内容工作室](https://michalflowers245-alt.github.io/workbench/?project=shanju-content-workbench) | 从活动素材到多平台文案 | [示例](https://michalflowers245-alt.github.io/workbench/?project=shanju-content-workbench) · [GitHub](https://github.com/michalflowers245-alt/shanju-content-workbench) |
+| 05 | [一一专属工作台](https://michalflowers245-alt.github.io/workbench/?project=aesthetics-workbench) | 顾问服务流程与沟通练习 | [示例](https://michalflowers245-alt.github.io/workbench/?project=aesthetics-workbench) · [GitHub](https://github.com/michalflowers245-alt/aesthetics-workbench) |
+| 06 | [公司大盘大脑](https://michalflowers245-alt.github.io/workbench/?project=company-brain) | 部门日报、项目进度与待办 | [示例](https://michalflowers245-alt.github.io/workbench/?project=company-brain) · [GitHub](https://github.com/michalflowers245-alt/company-brain) |
+| 07 | [港美股工作台](https://michalflowers245-alt.github.io/workbench/?project=hk-us-stock-workbench) | 模拟行情筛选与策略回放 | [示例](https://michalflowers245-alt.github.io/workbench/?project=hk-us-stock-workbench) · [GitHub](https://github.com/michalflowers245-alt/hk-us-stock-workbench) |
+| 08 | [有章 · 网页与PPT设计美学](https://michalflowers245-alt.github.io/premium-web-ppt/) | 六组原创案例与十种设计方向 | [浏览](https://michalflowers245-alt.github.io/premium-web-ppt/) · [GitHub](https://github.com/michalflowers245-alt/premium-web-ppt) |
+| 09 | [构图实验室 · 摄影构图](https://michalflowers245-alt.github.io/workbench/photography-composition/) | 六个场景，38 个取景示例 | [浏览](https://michalflowers245-alt.github.io/workbench/photography-composition/) · [GitHub](https://github.com/michalflowers245-alt/photography-composition) |
+| 10 | [暖炉厨房 · 健康西餐](https://michalflowers245-alt.github.io/workbench/western-cooking/) | 25 道两人份食谱与火候图解 | [浏览](https://michalflowers245-alt.github.io/workbench/western-cooking/) · [GitHub](https://github.com/michalflowers245-alt/healthy-western-cooking) |
+| 11 | [张熙个人简介](https://michalflowers245-alt.github.io/) | 个人经历与项目作品集 | [浏览](https://michalflowers245-alt.github.io/) · [GitHub](https://github.com/michalflowers245-alt/michalflowers245-alt.github.io) |
+| 12 | [炽月](https://michalflowers245-alt.github.io/workbench/games/cinder-moon/) | 横版动作游戏 · 试玩版 RC1 | [试玩](https://michalflowers245-alt.github.io/workbench/games/cinder-moon/) · [GitHub](https://github.com/michalflowers245-alt/cinder-moon) |
+| 13 | [请勿代答](https://michalflowers245-alt.github.io/workbench/games/do-not-answer/) | 文字解谜 · 首版与夜潮版 | [试玩](https://michalflowers245-alt.github.io/workbench/games/do-not-answer/) · [GitHub](https://github.com/michalflowers245-alt/do-not-answer) |
+
+前七项为公开交互示例，数据均为虚构。完整工作台的可用范围和运行条件见对应仓库。
+
 ## 工作台与本机工具
 
 - [local-workbench-hub](https://github.com/michalflowers245-alt/local-workbench-hub) — 本机项目总入口：查看已配置工作台状态、启动本地服务并打开常用链接；不会上传本机配置。
